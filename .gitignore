@@ -1,0 +1,13 @@
+*
+*.*
+!*.tex
+!data
+!data/media
+!data/media/*.jpg
+!data/media/*.png
+!data/media/*.jpeg
+!assets
+!assets/*.png
+!assets/*.jpg
+!README.md
+!.gitignore
